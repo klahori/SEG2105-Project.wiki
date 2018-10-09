@@ -4,7 +4,10 @@ To do list:
 	(still need all member to add their names to the readme file)
 
 3. A Word document that contains an UML Class diagram of your domain model only related to deliverable 1
-        (work in progress, getting rough idea of what we want for the UML diagram before making a word document for it)
+        (work in progress, getting rough idea of what we want for the UML diagram 
+        before making a word document for it)
+        UML diagram must have all classses
+        correct generalization and multiplicity as well as all the attributes
 
 2. **An APK of your app** (with the functionality described in deliverable 1). APK generated (debug one). APK can be found in<yourAndroidProject>/app/build/outputs/apk/app-debug.apk. 
 Name the APK after the name of your team group1_debug_apk.
@@ -33,6 +36,4 @@ Name the APK after the name of your team group1_debug_apk.
              well as other pages looking nice
 	   *once again not needed but if we have extra time we could try hashing the users passwords
 	
-
-4. 3 Unit test cases testing the creation of the accounts. You can include more than 3 test cases.
-(cant do until app is made)
+Optional admin can see the list of all users created so far in his/her welcome screen
