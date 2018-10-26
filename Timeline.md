@@ -1,4 +1,4 @@
-1. GitHub repository and User accounts (4%)  October 25
+
 
 2. Admin functionality (4%)November 10
 
