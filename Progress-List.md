@@ -1,1 +1,1 @@
-Khyber - All fields are validated
+Khyber - 5 Unit test cases (simple local tests). No need to include instrumentation or Espresso Tests (UI) 
