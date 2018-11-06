@@ -1,10 +1,7 @@
 Done List
 * Deliverable 1
 ****Deliverable 2****
-1. Admin has custom welcome page 
-2. Admin has a Service activity where they can: 
-*Admin can add delete and update services
-*Service+cost stored in data base
-*Cost can only be numbers
-*cost+service cannot be empty
-3. Signup role now uses radio buttons
+1. Can add services
+2.Can remove services no longer offered.
+3.Can edit services.
+4.Signup role now uses radio buttons
