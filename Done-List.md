@@ -6,3 +6,4 @@ Done List
 3. Can edit services.
 4. Signup role now uses radio buttons
 5. All fields are validated.
+6. 5 Unit test cases (simple local tests). No need to include instrumentation or Espresso Tests (UI) 
