@@ -7,3 +7,4 @@ Done List
 4. Signup role now uses radio buttons
 5. All fields are validated.
 6. 5 Unit test cases (simple local tests). No need to include instrumentation or Espresso Tests (UI) 
+7.  Integration with CircleCI to see the automated builds and automated testing. This will become mandatory for deliverable 4
