@@ -1,1 +1,1 @@
-Khyber - OPTIONAL – Integration with CircleCI to see the automated builds and automated testing. This will become mandatory for deliverable 4.
+Khyber - 
