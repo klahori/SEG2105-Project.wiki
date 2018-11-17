@@ -19,3 +19,5 @@ timeslots, by week, by day, etc.
 Usability is key for this feature!
 5. Can see the list of (his own) availability times.
 6. **optional** Can edit the availabilities 
+7. 2. 2 Unit test cases (simple local tests). 
+* Test cases must be relevant to the features of deliverable 3.
