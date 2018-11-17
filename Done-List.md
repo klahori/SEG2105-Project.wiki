@@ -17,4 +17,5 @@ select one or more services.
 feature as you want. That is, with a calendar or by selecting predefined
 timeslots, by week, by day, etc.
 Usability is key for this feature!
-5. Can see the list of (his own) availability times. 
+5. Can see the list of (his own) availability times.
+6. **optional** Can edit the availabilities 
