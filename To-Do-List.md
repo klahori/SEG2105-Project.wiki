@@ -7,4 +7,3 @@ To do list:
 date in the past when creating a timeslot or entering an invalid
 address. This should be implemented along with valid error messages.
 (-1 for each field in which the user input is not validated)
-4. **optional** Can edit the availabilities
